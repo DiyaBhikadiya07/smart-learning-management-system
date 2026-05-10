@@ -1,0 +1,7 @@
+/uploads/videos/
+/uploads/materials/
+/vendor/
+/node_modules/
+.env
+config/ai_config.php
+config/mail_config.php
